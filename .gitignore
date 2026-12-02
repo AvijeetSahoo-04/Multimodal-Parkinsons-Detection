@@ -1,0 +1,30 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.pth
+
+# Secrets & Environment
+.env
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# Large Datasets (keep lightweight voice/handwriting CSVs & samples)
+data/*
+!data/Parkinson_voice_data/
+!data/HandPD/
+!data/samples/
+
+# Runtime Uploads & OS
+uploads/*
+!uploads/.gitkeep
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
